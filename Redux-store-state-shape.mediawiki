@@ -1,3 +1,13 @@
+//there is one slice of state for session, two slice of state for Spots(all,one) and reviews also have two slice of states(spot reviews, user reviews(to be implemented in the future))
+const rootReducer = combineReducers({
+    session: sessionReducer,
+    spots:SpotsReducer,
+    reviews:ReviewsReducer
+
+});
+
+
+
 {
   session:{...}
 }
@@ -39,10 +49,4 @@ reviews:{
 }
 
 
-//there is one slice of state for session, two slice of state for Spots(all,one) and reviews also have two slice of states(spot reviews, user reviews(to be implemented in the future))
-const rootReducer = combineReducers({
-    session: sessionReducer,
-    spots:SpotsReducer,
-    reviews:ReviewsReducer
 
-});
